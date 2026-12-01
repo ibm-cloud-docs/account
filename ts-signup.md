@@ -3,7 +3,7 @@
 copyright:
 
   years: 2015, 2026
-lastupdated: "2026-01-08"
+lastupdated: "2026-12-01"
 
 keywords: troubleshoot account, authentication, IBMid accounts, sign-up error 
 
@@ -15,11 +15,11 @@ content-type: troubleshoot
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Why is my IBMid not associated with any {{site.data.keyword.cloud_notm}} accounts?
+# Why is my IBMid not linked to an {{site.data.keyword.cloud_notm}} account?
 {: #ts_unabletologin}
 {: troubleshoot}
 
-Your IBMid must be associated with an {{site.data.keyword.Bluemix}} account.
+You can't log in to {{site.data.keyword.cloud_notm}} when your IBMid isn't associated with an account, so you see an authentication message instead of the console.
 {: shortdesc}
 
 When you log in to {{site.data.keyword.cloud_notm}}, the following message is displayed:

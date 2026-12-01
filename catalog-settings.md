@@ -3,7 +3,7 @@
 copyright:
 
   years: 2019, 2026
-lastupdated: "2026-10-12"
+lastupdated: "2026-12-01"
 
 
 keywords: catalog, private catalogs, visibility, filter catalog, hide product, catalog filtering, enterprise, account group, child account, account, restrict
@@ -12,11 +12,13 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Managing catalog settings
+# Managing {{site.data.keyword.cloud_notm}} catalog visibility and product access
 {: #filter-account}
 
-As the account owner or administrator, you can manage the settings for all catalogs across your account. Management tasks include setting the visibility of the {{site.data.keyword.cloud}} catalog and controlling access to products in the public catalog and private catalogs for users in your account. You can also  follow the changes that have been made to your private catalogs with audit logs. Changes to your private catalog are associated with your account, products, and catalog.
+{{site.data.keyword.cloud_notm}} catalog settings let you control catalog visibility and product access for users in your account, and review private catalog audit logs.
 {: shortdesc}
+
+As the account owner or administrator, you can manage the settings for all catalogs across your account. Management tasks include setting the visibility of the {{site.data.keyword.cloud}} catalog and controlling access to products in the public catalog and private catalogs for users in your account. You can also follow the changes that have been made to your private catalogs with audit logs. Changes to your private catalog are associated with your account, products, and catalog.
 
 All private catalogs that are in an account inherit filters that are set by the account owner or administrator at the account level. In addition, if the account is a parent account in an {{site.data.keyword.cloud_notm}} enterprise, the filters apply to all child account groups and accounts.
 {: tip}

@@ -2,7 +2,7 @@
 copyright:
 
   years: 2022, 2026
-lastupdated: "2026-11-11"
+lastupdated: "2026-11-26"
 
 keywords: carbon calculator, cloud carbon calculator, emission calculator, carbon footprint, sustainability, FAQs
 
@@ -34,6 +34,8 @@ Emissions from key greenhouse gases are measured in metric tons of carbon dioxid
 
 The carbon calculator dynamically filters account-specific data based on your selected time range such as **Current year**, **Last available month**, **Last year**, **Last available quarter**, or any **Custom time range**. It displays only the associated data centers, locations, and services that are active during that period.
 {: tip}
+
+
 
 ## Tracking enterprise emissions with the carbon calculator
 {: #tracking-emissions-enterprise}

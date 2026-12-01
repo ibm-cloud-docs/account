@@ -3,7 +3,7 @@
 copyright:
 
   years: 2015, 2026
-lastupdated: "2026-11-11"
+lastupdated: "2026-12-01"
 
 keywords: estimate cost, cost example, billing example, payment example, calculating app price
 
@@ -13,10 +13,10 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Estimating monthly costs for a {{site.data.keyword.codeengineshort}} app with Cloudant and logging
+# Estimating monthly costs for a {{site.data.keyword.codeengineshort}} app with Cloudant
 {: #sample}
 
-Estimate the monthly cost of a {{site.data.keyword.codeenginefull}} app that uses {{site.data.keyword.cloudant_short_notm}}, {{site.data.keyword.logs_full_notm}}, and {{site.data.keyword.mon_full_notm}} by following a worked pricing example.
+{{site.data.keyword.codeengineshort}} pricing example shows how to estimate monthly app costs with {{site.data.keyword.cloudant_short_notm}}, {{site.data.keyword.logs_full_notm}}, and {{site.data.keyword.mon_full_notm}} so you can plan your budget.
 {: shortdesc}
 
 With {{site.data.keyword.codeenginefull}} you pay for only the memory and CPU needed to run your application, and any incoming HTTP calls. It includes [scaling to 0](/docs/codeengine?topic=codeengine-app-scale#app-scale-boundaries), if your application doesn't receive any traffic for a span of time. For example, assume a production application, which is always running, and the application has the following specifications:
