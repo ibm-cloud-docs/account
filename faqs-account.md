@@ -3,7 +3,7 @@
 copyright:
 
   years: 2015, 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-12-01"
 
 keywords: account settings, delete account, account errors, reassign account, view tags, batch registration, transfer account ownership, upgrade, convert, trial, Lite, cancel account, terminate account, suspend account
 
@@ -15,10 +15,10 @@ content-type: faq
 
 {{site.data.keyword.attribute-definition-list}}
 
-# FAQ for account settings and management
+# FAQ for managing {{site.data.keyword.cloud_notm}} account settings and users
 {: #accountfaqs}
 
-FAQ for your {{site.data.keyword.cloud}} account might include questions about upgrading an account, reassigning users, resolving account errors, or tagging resources in an account. To find all FAQ for {{site.data.keyword.cloud_notm}}, see our [FAQ library](/docs/faqs).
+FAQ for {{site.data.keyword.cloud_notm}} accounts helps you find answers about upgrading accounts, reassigning users, resolving errors, and tagging resources. To find all FAQ for {{site.data.keyword.cloud_notm}}, see our [FAQ library](/docs/faqs).
 {: shortdesc}
 
 ## How do I create an {{site.data.keyword.cloud_notm}} account?
