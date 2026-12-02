@@ -3,7 +3,7 @@
 copyright:
 
   years: 2020, 2026
-lastupdated: "2026-06-05"
+lastupdated: "2026-12-02"
 
 keywords: migration FAQs, data centers
 
@@ -15,10 +15,11 @@ content-type: faq
 
 {{site.data.keyword.attribute-definition-list}}
 
-# FAQ about migrating resources to a different data center
+# FAQ about migrating {{site.data.keyword.cloud_notm}} resources to a new data center
 {: #faqs-migrating-resources}
 
-FAQ about migrating resources includes questions about resource and data center migrations in {{site.data.keyword.cloud_notm}}. You can find answers about why migrations are required, how to select new data centers and configurations, and what to expect during the transition period. You will also find answers about bandwidth, IP addresses, networking changes, and how to migrate your data smoothly. To find all FAQ for {{site.data.keyword.cloud}}, see our [FAQ library](/docs/faqs).
+FAQ about migrating resources helps you plan your move to a new {{site.data.keyword.cloud_notm}} data center by explaining why migrations occur and what to expect during the transition. To find all FAQ for {{site.data.keyword.cloud}}, see our [FAQ library](/docs/faqs).
+{: shortdesc}
 
 ## Why am I required to migrate my resources?
 {: #dc-required-move}

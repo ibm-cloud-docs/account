@@ -3,7 +3,7 @@
 copyright:
 
   years: 2019, 2026
-lastupdated: "2026-10-12"
+lastupdated: "2026-12-02"
 
 keywords: catalog, catalogs, private catalogs, account catalogs, catalog visibility, software visibility, import software
 
@@ -13,10 +13,10 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Onboarding software to your account
+# Onboarding software to a {{site.data.keyword.cloud_notm}} private catalog
 {: #create-private-catalog}
 
-The process to onboard software to your account includes importing a version to a private catalog, validating that the version can be successfully installed on the target infrastructure that you require, and publishing the software to your account. The software is then available to users in your account.
+{{site.data.keyword.cloud_notm}} private catalogs let you import, validate, and publish software so that users in your account can deploy it on your target infrastructure.
 {: shortdesc}
 
 ## Before you begin

@@ -3,7 +3,7 @@
 copyright:
 
   years: 2015, 2026
-lastupdated: "2026-10-23"
+lastupdated: "2026-12-02"
 
 keywords: edit profile, profile information, change profile, update profile, cookies, tracking, privacy, set up profile, company information, company details, company account, company profile, company contact
 
@@ -16,7 +16,7 @@ subcollection: account
 # Updating your {{site.data.keyword.cloud}} profile and company information
 {: #usersettings}
 
-Update your {{site.data.keyword.cloud}}d profile to add personal information, manage notifications, and maintain company details so teammates can identify you and your role.
+{{site.data.keyword.cloud_notm}} lets you update your profile photo, personal information, cookie settings, and company details so teammates can identify you and your role.
 {: shortdesc}
 
 Your profile is shared across all {{site.data.keyword.cloud}} accounts that you can access. You can also update your company profile, which contains company information and details about the primary account holder. If you have administrative access or higher, you can update your company contact information.

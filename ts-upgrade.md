@@ -3,7 +3,7 @@
 copyright:
 
   years: 2021, 2026
-lastupdated: "2026-10-23"
+lastupdated: "2026-12-02"
 
 keywords: troubleshoot account, upgrade account, upgrade issue
 subcollection: account
@@ -31,5 +31,5 @@ Looks like you don't have access to view this page. Contact the account owner fo
 To upgrade your account, you must have an access policy with the Editor role or higher on all account management services. 
 {: tsCauses}
 
-Contact the account owner to request access to upgrade your account. For more information, see [Upgrading your account](/docs/account?topic=account-upgrading-account).
+Contact the account owner to request access to upgrade your account. For more information, see [Tracking usage and spend for {{site.data.keyword.cloud_notm}} projects by using tags](/docs/account?topic=account-upgrading-account).
 {: tsResolve}

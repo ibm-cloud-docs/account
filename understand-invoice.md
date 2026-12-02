@@ -3,7 +3,7 @@
 copyright:
 
   years: 2022, 2026
-lastupdated: "2026-10-20"
+lastupdated: "2026-12-02"
 
 keywords: invoices, understanding invoice, iaas invoice, paas invoice, IBM invoices, invoice information, currency change
 
@@ -13,10 +13,10 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Understanding your {{site.data.keyword.cloud_notm}} invoice charges
+# Understanding {{site.data.keyword.cloud_notm}} invoice charges and account types
 {: #understand-invoices}
 
-Review your IBM Cloud invoice to understand monthly usage charges, fees, and how billing differs across account types such as Subscription and Pay-As-You-Go.
+{{site.data.keyword.cloud}} lets you review invoice charges by account type, so you can understand your monthly usage costs and find the right place to view your invoice.
 {: shortdesc}
 
 Billable accounts can view their invoice or expected invoiced charges at any time on the [Invoices](https://cloud.ibm.com/billing/invoices){: external} page from the billing and usage dashboard in the {{site.data.keyword.cloud}} console.

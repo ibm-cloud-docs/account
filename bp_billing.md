@@ -3,7 +3,7 @@
 copyright:
 
   years: 2019, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-02"
 
 keywords: best practice billing, best practice usage, automate billing, track costs
 
@@ -13,10 +13,10 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Best practices for billing and usage
+# Best practices for managing {{site.data.keyword.cloud_notm}} billing and usage
 {: #billing-best-practices}
 
-Follow our best practices to learn about {{site.data.keyword.cloud}} billing options and tools that you can use to track your usage and manage invoicing and payments.
+Apply {{site.data.keyword.cloud_notm}} billing best practices to choose the right account type, track resource costs by using tags, and automate billing workflows.
 {: shortdesc}
 
 ## Choose an account type that fits your usage

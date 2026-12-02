@@ -4,7 +4,7 @@ copyright:
 
   years: 2024, 2026
 
-lastupdated: "2026-10-23"
+lastupdated: "2026-12-02"
 
 keywords: close account, cancel account, delete account, terminate account, IBM Cloud account
 
@@ -14,11 +14,13 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Closing your {{site.data.keyword.cloud}} account permanently
+# Closing your {{site.data.keyword.cloud_notm}} account permanently
 {: #account-close}
 
-When you decide that you no longer need your {{site.data.keyword.cloud}} account, you can close the account by using the {{site.data.keyword.cloud_notm}} console. If you need assistance with the process, don't hesitate to [contact us](/unifiedsupport/supportcenter){: external}.
+{{site.data.keyword.cloud_notm}} lets you close an account that you no longer need by canceling services, devices, and billing items, which stops usage across the account.
 {: shortdesc}
+
+If you need assistance with the process, [contact us](/unifiedsupport/supportcenter){: external}.
 
 ## Step 1: Canceling all services
 {: #cancel-services}

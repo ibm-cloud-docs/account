@@ -3,7 +3,7 @@
 copyright:
 
   years: 2020, 2026
-lastupdated: "2026-10-12"
+lastupdated: "2026-12-02"
 
 keywords: catalog, restrict visibility, hide product, restrict by user, filter catalog, private catalog, catalog management service, public catalog, delete catalog, create catalog, catalog banner
 
@@ -13,10 +13,10 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Customizing the {{site.data.keyword.cloud_notm}} catalog and private catalogs for users in your account
+# Customizing {{site.data.keyword.cloud_notm}} public and private catalogs
 {: #restrict-by-user}
 
-Private catalogs provide a way to centrally manage access to products in the {{site.data.keyword.cloud}} catalog and your own catalogs. You can customize the public catalog and your private catalogs to make specific solutions available to users in your account. By doing so, you can ensure that your catalogs are relevant to your business.
+Customize {{site.data.keyword.cloud_notm}} public and private catalogs to centrally control product access and make approved solutions available to account users.
 {: shortdesc}
 
 

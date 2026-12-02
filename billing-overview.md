@@ -3,7 +3,7 @@
 copyright:
 
   years: 2019, 2026
-llastupdated: "2026-10-23"
+llastupdated: "2026-12-02"
 
 keywords: IBM Cloud billing, payments, costs, usage, spending
 
@@ -13,10 +13,10 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Video: Managing billing, usage, and payments in {{site.data.keyword.cloud_notm}}
+# Video: Managing {{site.data.keyword.cloud_notm}} billing, usage, and payments
 {: #overview-billing}
 
-Learn about the {{site.data.keyword.cloud}} billing options and tools that you can use to track your usage and manage invoicing and payments.
+{{site.data.keyword.cloud_notm}} billing tools let you track resource usage, set spending limits, and manage invoices and payments so you can control costs in your account.
 {: shortdesc}
 
 ![Introduction to IBM Cloud billing and usage](https://www.kaltura.com/p/1773841/sp/177384100/embedIframeJs/uiconf_id/27941801/partner_id/1773841?iframeembed=true&entry_id=1_w31ph24n){: video output="iframe" data-script="#video-transcript-billing-usage" id="mediacenter-player" frameborder="0" width="560" height="315" webkitallowfullscreen mozallowfullscreen allowfullscreen}

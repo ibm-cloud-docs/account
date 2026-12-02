@@ -3,7 +3,7 @@
 copyright:
 
   years: 2020, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-02"
 
 keywords: GB-hour, container usage, runtime, charge
 
@@ -15,10 +15,10 @@ content-type: faq
 
 {{site.data.keyword.attribute-definition-list}}
 
-# FAQ for subscription accounts
+# FAQ for managing {{site.data.keyword.cloud_notm}} subscription accounts
 {: #faq-subscription-account}
 
-FAQ for subscription accounts include entries about subscription credit, subscription terms, and other subscription-related self-help information. To find all FAQ for {{site.data.keyword.cloud}}, see our [FAQ library](/docs/faqs).
+Manage {{site.data.keyword.cloud_notm}} subscription accounts, apply credit codes, and track spending commitments by reviewing answers to frequently asked questions. To find all FAQ for {{site.data.keyword.cloud_notm}}, see our [FAQ library](/docs/faqs).
 {: shortdesc}
 
 ## How do I add subscription credit to my account?

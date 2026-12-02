@@ -3,7 +3,7 @@
 copyright:
 
   years: 2018, 2026
-lastupdated: "2026-04-17"
+lastupdated: "2026-12-02"
 
 keywords: organizing resources, organizing resource groups, account best practices, best practices account, access best practice, my resources, administrator, administrator role
 
@@ -13,10 +13,10 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Best practices for organizing resources and assigning access
+# Best practices for organizing {{site.data.keyword.cloud_notm}} resources and access
 {: #account_setup}
 
-After you set up your {{site.data.keyword.cloud}} account, you're ready to start planning how you want to organize [resources](#x2004267){: term} and assign access to identities in your account. These best practices provide you with the basic building blocks to enable successful and secure app development in {{site.data.keyword.cloud_notm}}.
+Organize {{site.data.keyword.cloud_notm}} resources into resource groups and assign IAM access roles to secure development environments and control project access.
 {: shortdesc}
 
 The following best practices focus on resources that are enabled for {{site.data.keyword.cloud_notm}} Identity and Access Management (IAM) and that are assigned to resource groups. Classic infrastructure services aren't IAM-enabled, which means that they can't be assigned to resource groups.

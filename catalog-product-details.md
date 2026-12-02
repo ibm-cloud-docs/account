@@ -3,7 +3,7 @@
 copyright:
 
   years: 2021, 2026
-lastupdated: "2026-10-23"
+lastupdated: "2026-12-02"
 
 keywords: onboard software, catalog details, software, catalog entry, about, product page, catalog listing
 
@@ -13,10 +13,10 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Defining your {{site.data.keyword.cloud}} catalog product listing details
+# Defining {{site.data.keyword.cloud_notm}} catalog product listing details
 {: #cm-catalog-details}
 
-When you publish your product to the catalog, users with access to your private catalog can view a tile with the product name, logo, and other details that you add during onboarding. To help users easily find your product in the catalog, you can specify specific keywords and filters that apply to your product.
+Define {{site.data.keyword.cloud_notm}} catalog product listing details, including names, logos, and search filters, to help users quickly discover your software.
 {: shortdesc}
 
 ## Providing catalog entry details

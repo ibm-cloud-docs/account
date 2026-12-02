@@ -3,7 +3,7 @@
 copyright:
 
   years: 2018, 2026
-lastupdated: "2026-07-01"
+lastupdated: "2026-12-02"
 
 keywords: GDPR, europe, ACS, EU, EU Supported
 
@@ -13,10 +13,10 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Enabling EU support for your account
+# Enabling EU support for your {{site.data.keyword.cloud_notm}} account
 {: #eu-supported}
 
-If you're the account owner, you can add another layer of protection to your data in the European Union. Turning on EU support for your account ensures that any support ticket you create is sent to {{site.data.keyword.IBM}} support teams in Europe. An EU supported account is useful if, for example, you use resources to process personal data for European citizens.
+{{site.data.keyword.cloud_notm}} account owners can enable EU support to route support tickets to {{site.data.keyword.IBM}} teams in Europe and protect personal data of European citizens.
 {: shortdesc}
 
 Turning on the EU supported setting limits Client Service Delivery that is provided by {{site.data.keyword.cloud}} to team members in the European Union region. However, {{site.data.keyword.cloud_notm}} processing activities might be performed by teams that are outside of the EU region. Global teams might be contacted when support tickets aren't resolved by the ACS teams in the EU region. The global teams are always contacted at the instruction of the EU support team and only when there's no impact to the security or privacy of your data.

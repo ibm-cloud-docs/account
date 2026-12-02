@@ -3,7 +3,7 @@
 copyright:
 
   years: 2020, 2026
-lastupdated: "2026-10-12"
+lastupdated: "2026-12-02"
 
 keywords: catalog, private catalog, update, private catalog product, update version, versions
 
@@ -13,11 +13,13 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Updating your software
+# Updating software in your {{site.data.keyword.cloud_notm}} private catalog
 {: #update-private}
 
-To update the software that's in your private catalog, you can add a new version or update and republish an existing version.
+{{site.data.keyword.cloud_notm}} private catalogs let you add a new version or republish an existing version so users in your account can deploy current software.
 {: shortdesc}
+
+To update the software that's in your private catalog, you can add a new version or update and republish an existing version.
 
 ## Before you begin
 {: #prereq-update}

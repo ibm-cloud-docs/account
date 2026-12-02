@@ -2,7 +2,7 @@
 
 copyright:
   years: 2015, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-02"
 
 keywords: payment, charges, pricing plan, service cost, cost, pricing tier, pricing model, pricing
 
@@ -12,11 +12,13 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Understanding {{site.data.keyword.cloud}} billing and pricing charges
+# Understanding {{site.data.keyword.cloud_notm}} billing and pricing charges
 {: #billing-pricing-charges}
 
-Understand how {{site.data.keyword.cloud}} charges vary by resource usage, including API calls, instances, memory, and storage, across fixed, tiered, and block pricing models.
+{{site.data.keyword.cloud_notm}} lets you review how fixed, metered, tiered, and reserved pricing models affect your charges so you can plan and track costs for your resources.
 {: shortdesc}
+
+Charges vary by resource usage, including API calls, instances, memory, and storage.
 
 {{site.data.keyword.cloud_notm}} provides detailed [cost estimators](/docs/account?topic=account-estimate-cost) to help you plan for charges.
 {: tip}

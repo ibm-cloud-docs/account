@@ -3,7 +3,7 @@
 copyright:
 
   years: 2018, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-02"
 
 keywords:
 
@@ -20,7 +20,7 @@ subcollection: account
 
 
 
-{{site.data.keyword.cloud_notm}} services, such as account management, generate activity tracking events.
+{{site.data.keyword.cloud_notm}} activity tracking events for account management let you investigate abnormal activity and critical actions and meet regulatory audit requirements.
 {: shortdesc}
 
 Activity tracking events report on activities that change the state of a service in {{site.data.keyword.cloud_notm}}. You can use the events to investigate abnormal activity and critical actions and to comply with regulatory audit requirements.
