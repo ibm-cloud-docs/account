@@ -2,7 +2,7 @@
 
 copyright:
   years: 2023, 2026
-lastupdated: "2026-04-16"
+lastupdated: "2026-12-02"
 
 keywords: catalog, private catalogs, IAM access, Schematics service, cross accounts, target account, projects
 
@@ -34,7 +34,7 @@ You might want to use a target account to validate software for the following re
 - Verify that you're using a Pay-As-You-Go or Subscription account. See [Viewing your account type](/docs/account?topic=account-account_settings#view-acct-type) for more details.
 - Make sure that you have the [administrator role on the catalog management service](/docs/iam?topic=iam-account-services&interface=ui#catalog-management-account-management) or have the catalog administrator complete this task.
 - Set up [service-to-service authorization](/docs/account?topic=account-catalog-service-authorization).
-- If you want to link a private catalog with a project, you must have a catalog and a project created. For more information on creating a private catalog, see [Customizing the IBM Cloud catalog and private catalogs for users in your account](/docs/account?topic=account-restrict-by-user&interface=ui). For more information on creating a project, see [Creating a project](/docs/secure-enterprise?topic=secure-enterprise-setup-project&interface=ui).
+- If you want to link a private catalog with a project, you must have a catalog and a project created. For more information on creating a private catalog, see [Customizing {{site.data.keyword.cloud_notm}} public and private catalogs](/docs/account?topic=account-restrict-by-user&interface=ui). For more information on creating a project, see [Creating a project](/docs/secure-enterprise?topic=secure-enterprise-setup-project&interface=ui).
 
 ## Using an {{site.data.keyword.cloud_notm}} API key
 {: #target-api-key}
@@ -134,7 +134,7 @@ Users can now use the added target account to validate and add scans to any prod
 
 You can configure a target account for a private catalog with a project. If you link your catalog to a project, you can synchronize the status between them. For example, when you create a new software with a specific version in your catalog, a configuration is created in your project with the same version. After you link your catalog with a project, you can validate your version either in Catalog management, or in Projects, but you need to validate it only once.
 
-You must have a private catalog and a project that is created before you can configure a target account and link your catalog to a project. For more information on creating a private catalog, see [Customizing the IBM Cloud catalog and private catalogs for users in your account](/docs/account?topic=account-restrict-by-user&interface=ui). For more information on creating a project, see [Creating a project](/docs/secure-enterprise?topic=secure-enterprise-setup-project&interface=ui).
+You must have a private catalog and a project that is created before you can configure a target account and link your catalog to a project. For more information on creating a private catalog, see [Customizing {{site.data.keyword.cloud_notm}} public and private catalogs](/docs/account?topic=account-restrict-by-user&interface=ui). For more information on creating a project, see [Creating a project](/docs/secure-enterprise?topic=secure-enterprise-setup-project&interface=ui).
 {: note}
 
 To add a target account by using a project ID, complete the following steps:

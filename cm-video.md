@@ -3,7 +3,7 @@
 copyright:
 
   years: 2023, 2026
-lastupdated: "2026-10-23"
+lastupdated: "2026-12-02"
 
 keywords: catalog, catalog management, manage catalogs, video
 
@@ -25,7 +25,7 @@ To achieve this, you create one catalog that includes all products in the {{site
 
 For information about managing settings for all catalogs in your account, go to [Managing catalog settings](/docs/account?topic=account-filter-account&interface=ui).
 
-For information about filtering the products that are available to users in your account, go to [Customizing the IBM Cloud catalog and private catalogs for users in your account](/docs/account?topic=account-restrict-by-user&interface=ui).
+For information about filtering the products that are available to users in your account, go to [Customizing {{site.data.keyword.cloud_notm}} public and private catalogs](/docs/account?topic=account-restrict-by-user&interface=ui).
 
 When you're ready, head over to [Catalog management](/content-mgmt/overview){: external} in the {{site.data.keyword.cloud_notm}} console to get started.
 

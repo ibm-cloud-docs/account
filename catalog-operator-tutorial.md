@@ -3,7 +3,7 @@
 copyright:
 
   years: 2021, 2026
-lastupdated: "2026-11-25"
+lastupdated: "2026-12-02"
 
 keywords: onboard software, operator, validate, test, Red Hat OpenShift cluster, sample Node-RED Operator, CSV file, CSV, operator bundle, TGZ file
 
@@ -19,7 +19,7 @@ completion-time: 45m
 {{site.data.keyword.attribute-definition-list}}
 
 
-# Onboarding an Operator from GitHub to a private catalog
+# Onboard a GitHub Operator to an {{site.data.keyword.cloud_notm}} private catalog
 {: #catalog-operator-gh}
 {: toc-content-type="tutorial"}
 {: toc-services="Registry"}
@@ -28,7 +28,7 @@ completion-time: 45m
 Operator onboarding, publishing, discovery, and installation capabilities in {{site.data.keyword.cloud_notm}} catalog are deprecated and will be removed on March 31, 2027. To continue discovering and installing operators for {{site.data.keyword.openshiftshort}} environments, migrate to {{site.data.keyword.redhat_notm}} OperatorHub, the operator ecosystem for {{site.data.keyword.openshiftshort}}. Existing operators already installed in clusters will continue to run after the effective date. However, IBM will no longer provide support, maintenance, or updates for operators distributed through the {{site.data.keyword.cloud_notm}} catalog.
 {: deprecated}
 
-This tutorial walks you through onboarding an Operator from GitHub to an IBM Cloud private catalog using a TGZ or CSV file and validating it for account users.
+{{site.data.keyword.cloud}} private catalogs let you onboard an Operator from GitHub using a TGZ or CSV file, so account users can install it on {{site.data.keyword.redhat_notm}} {{site.data.keyword.openshiftshort}} clusters.
 {: shortdesc}
 
 By completing this tutorial, you learn how to create a private catalog, import your CSV or TGZ file, validate that it can be installed on a Red Hat OpenShift cluster, and make the Operator available to users who have access to your account.

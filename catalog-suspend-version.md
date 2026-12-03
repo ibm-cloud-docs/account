@@ -2,8 +2,8 @@
 
 copyright:
 
-  years: 2021, 2025
-lastupdated: "2025-01-28"
+  years: 2021, 2026
+lastupdated: "2026-12-02"
 
 keywords: onboard software, suspend, support, software, sellers, catalog, Partner Center - Sell, remove, delete, deprecate, catalogs, private catalogs
 
@@ -13,10 +13,10 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Suspending a version of a private product
+# Suspending a product version in a {{site.data.keyword.cloud_notm}} private catalog
 {: #suspend-product}
 
-If you need to remove a version of your software that's published to your account without permanently deleting or deprecating it, you can suspend it for 7 days. Suspending a product can be useful if, for example, you discover a bug or a vulnerability in your product that must be investigated before more users install it.
+Suspend a product version in your {{site.data.keyword.cloud_notm}} private catalog to temporarily halt new installations while investigating bugs or vulnerabilities.
 {: shortdesc}
 
 Suspending a version of your product will not permanently delete it from your account. If you need to permanently delete a version of your product, deprecate it instead.

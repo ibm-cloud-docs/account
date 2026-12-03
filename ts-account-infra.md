@@ -3,7 +3,7 @@
 copyright:
 
   years: 2015, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-02"
 
 keywords: troubleshoot account, infrastructure access, infrastructure services 
 
@@ -35,5 +35,5 @@ Multiple reasons why the message is displayed:
 * You have a [Lite account](/docs/account?topic=account-accounts-types#liteaccount), which does not allow access to infrastructure services.
 * Your account is not linked to an infrastructure account.
 
-To resolve this issue, you must upgrade to a Pay-As-You-Go or Subscription account. For more information, see [Upgrading your account](/docs/account?topic=account-upgrading-account).
+To resolve this issue, you must upgrade to a Pay-As-You-Go or Subscription account. For more information, see [Tracking usage and spend for {{site.data.keyword.cloud_notm}} projects by using tags](/docs/account?topic=account-upgrading-account).
 {: tsResolve}

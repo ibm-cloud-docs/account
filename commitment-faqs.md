@@ -3,7 +3,7 @@
 copyright:
 
   years: 2019, 2026
-lastupdated: "2026-11-11"
+lastupdated: "2026-12-02"
 
 keywords: IBM Cloud billing, commitment model, using commitments, FAQs, enterprise savings plan, savings plan, pay as you go with committed use
 
@@ -15,11 +15,11 @@ content-type: faq
 
 {{site.data.keyword.attribute-definition-list}}
 
-# FAQ for {{site.data.keyword.cloud}} Enterprise Savings Plan commitments
+# FAQ for {{site.data.keyword.cloud_notm}} Enterprise Savings Plan commitments
 {: #commitmentfaqs}
 
-FAQ for {{site.data.keyword.cloud_notm}} Enterprise Savings Plan might include questions on signing up, viewing commitments and usage, invoicing, and adding child accounts to an enterprise. To find all FAQ for {{site.data.keyword.cloud_notm}}, see our [FAQ library](/docs/faqs).
-{: #shortdesc}
+FAQ for {{site.data.keyword.cloud_notm}} Enterprise Savings Plan helps you find answers about signing up, viewing commitments and usage, invoicing, and adding child accounts. To find all FAQ for {{site.data.keyword.cloud_notm}}, see our [FAQ library](/docs/faqs).
+{: shortdesc}
 
 ## What is the difference between an Enterprise Savings Plan and a Subscription account?
 {: #commitment-subscription}

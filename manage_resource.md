@@ -2,7 +2,7 @@
 copyright:
 
   years: 2019, 2026
-lastupdated: "2026-10-23"
+lastupdated: "2026-12-02"
 
 keywords: resource, account resources, create resource, access to create resources, delete resource, delete instance, search, find, search for instance, search for resource
 
@@ -14,8 +14,10 @@ subcollection: account
 # Managing {{site.data.keyword.cloud_notm}} resources
 {: #manage_resource}
 
-A [resource](x2004267){: term} is anything that you can create from the catalog that is managed by and contained within a resource group. You can create and manage resources by going to your [resource list](https://cloud.ibm.com/resources) in the {{site.data.keyword.cloud}} console or by using the command-line interface (CLI).
+{{site.data.keyword.cloud_notm}} lets you create, search for, and delete resources in the console, CLI, API, or Terraform so you can manage the services in your account.
 {: shortdesc}
+
+A [resource](x2004267){: term} is anything that you can create from the catalog that is managed by and contained within a resource group. You can create and manage resources by going to your [resource list](https://cloud.ibm.com/resources) in the {{site.data.keyword.cloud}} console or by using the command-line interface (CLI).
 
 Services that are managed by using {{site.data.keyword.cloud_notm}} [Identity and Access Management (IAM) access control](/docs/iam?topic=iam-userroles) and belong to a resource group have several benefits. Because resource groups are not scoped by location, you can create apps and services from different locations in the same resource group. You can also use fine-grained access control down to an individual instance within a resource group.
 
@@ -451,7 +453,7 @@ You can delete a resource in the console by using the following steps:
 {: #delete-resource-cli}
 {: cli}
 
-You can delete a resource by using the {{site.data.keyword.Bluemix}} Command Line Interface. For detailed information about managing IBM Cloud resources, see [Working with resources and resource groups](/docs/cli?topic=cli-ibmcloud_commands_resource).
+You can delete a resource by using the {{site.data.keyword.cloud_notm}} Command Line Interface. For detailed information about managing {{site.data.keyword.cloud_notm}} resources, see [Working with resources and resource groups](/docs/cli?topic=cli-ibmcloud_commands_resource).
 
 1. Log in, and select the account.
 

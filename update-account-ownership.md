@@ -3,7 +3,7 @@
 copyright:
 
   years: 2019, 2026
-lastupdated: "2026-04-17"
+lastupdated: "2026-12-02"
 
 keywords: change owner, transfer account, transfer account ownership, switch owner, transfer owner, classic infrastructure, account owner, second account owner, two account owners, alternative account owner, trusted profile
 
@@ -13,11 +13,13 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Updating account ownership
+# Updating and transferring {{site.data.keyword.cloud_notm}} account ownership
 {: #transfer}
 
-You can update your {{site.data.keyword.cloud}} account's ownership and transfer your account to a different owner by creating a support case with information about the new owner. You can transfer only Pay-As-You-Go or Subscription accounts. If you're the owner of an account with classic infrastructure, you can also set a [trusted profile](/docs/iam?topic=iam-create-trusted-profile) as the alternative account owner. The alternative account owner has the highest level of classic infrastructure permissions and more capabilities. An alternative account owner helps ensure that you always have a secure way to manage account ownership. For example, if the primary account owner leaves your organization or isn't available.
+Update {{site.data.keyword.cloud_notm}} account ownership and transfer your account to a new owner by creating a support case to ensure uninterrupted administration.
 {: shortdesc}
+
+You can transfer only Pay-As-You-Go or Subscription accounts. If you own an account with classic infrastructure, you can also set a [trusted profile](/docs/iam?topic=iam-create-trusted-profile) as the alternative account owner to manage classic infrastructure permissions if the primary account owner is unavailable.
 
 Every {{site.data.keyword.cloud_notm}} account must have a valid account owner. Accounts without a valid account owner are subject to suspension and possible termination.
 {: note}

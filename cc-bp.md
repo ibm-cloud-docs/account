@@ -1,8 +1,8 @@
 ---
 copyright:
 
-  years: 2022, 2025
-lastupdated: "2025-11-15"
+  years: 2022, 2026
+lastupdated: "2026-12-02"
 
 keywords: carbon calculator, cloud carbon calculator, emission calculator, carbon footprint, sustainability, best practices
 
@@ -12,10 +12,13 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Best practices for lowering your account's carbon emissions
+# Best practices for lowering {{site.data.keyword.cloud_notm}} carbon emissions
 {: #account_setup_carbon}
 
-These best practices help you to learn about {{site.data.keyword.cloud_notm}}'s carbon calculator features and options that you can use to track carbon emissions and reduce the carbon footprint of your account. To view your carbon emissions data, go to the [carbon calculator page](/billing/carbon-calculator). If you'd like to know more about the carbon calculator, see [Working with {{site.data.keyword.cloud_notm}}'s carbon calculator](/docs/account?topic=account-what-is-cloud-calc).
+{{site.data.keyword.cloud_notm}} best practices help you track carbon emissions and reduce your account's carbon footprint by compressing data and removing unused resources.
+{: shortdesc}
+
+To view your carbon emissions data, go to the [carbon calculator page](/billing/carbon-calculator). If you'd like to know more about the carbon calculator, see [Working with {{site.data.keyword.cloud_notm}}'s carbon calculator](/docs/account?topic=account-what-is-cloud-calc).
 
 ## Compress your data
 {: #compress_data}

@@ -3,7 +3,7 @@
 copyright:
 
   years: 2018, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-02"
 
 keywords: feature code, subscription code, subscription credit, support credit, promo code
 
@@ -13,10 +13,10 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}} 
 
-# Applying feature codes to your {{site.data.keyword.cloud}} account
+# Applying feature codes to your {{site.data.keyword.cloud_notm}} account
 {: #codes}
 
-You can apply feature codes to take advantage of {{site.data.keyword.Bluemix}} resources or capabilities. Feature codes are typically provided for online courses and certain events, such as educational sessions or conference workshops.
+Apply feature codes to your {{site.data.keyword.cloud_notm}} account to access platform resources and expanded capabilities for online courses and workshop events.
 {: shortdesc}
 
 Are you looking for details about adding subscription credit to your account? See [Managing subscriptions](/docs/account?topic=account-subscriptions) for more information.

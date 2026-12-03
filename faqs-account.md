@@ -3,7 +3,7 @@
 copyright:
 
   years: 2015, 2026
-lastupdated: "2026-12-01"
+lastupdated: "2026-12-02"
 
 keywords: account settings, delete account, account errors, reassign account, view tags, batch registration, transfer account ownership, upgrade, convert, trial, Lite, cancel account, terminate account, suspend account
 
@@ -81,7 +81,7 @@ If your credit card requires a MasterCard SecureCode that is sent to a mobile ph
 
 To upgrade your Lite account, go to your [account settings](/account/settings). In the Account Upgrade section, click **Add credit card** to upgrade to a Pay-As-You-Go account, or click **Upgrade** for a Subscription account.
 
-See [Upgrading your account](/docs/account?topic=account-upgrading-account) for more information.
+See [Tracking usage and spend for {{site.data.keyword.cloud_notm}} projects by using tags](/docs/account?topic=account-upgrading-account) for more information.
 
 ## If I upgrade my Lite account, can I continue to use my existing instances?
 {: #nochange}

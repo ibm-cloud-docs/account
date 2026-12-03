@@ -2,8 +2,8 @@
 
 copyright:
 
-  years: 2025
-lastupdated: "2025-01-28"
+  years: 2026
+lastupdated: "2026-12-02"
 
 keywords: Projects, usage, billing, spend, bill back
 
@@ -13,11 +13,13 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Tracking usage and spend for projects
+# Tracking usage and spend for {{site.data.keyword.cloud_notm}} projects by using tags
 {: #project-usage-spend}
 
-As a billing or FinOps manager, you need to track spending for teams in your organization and bill them back for the resources that they deploy. [Projects](#x2035151){: term} help with accounting by ensuring that all resources that are associated with a project can be tracked back to the project with tagging and resource usage reports.
+Track spend for {{site.data.keyword.cloud_notm}} projects by using service tags and usage reports so you can bill teams back for the resources that they deploy.
 {: shortdesc}
+
+As a billing or FinOps manager, you need to track spending for teams in your organization and bill them back for the resources that they deploy. Projects{: term} help with accounting by ensuring that all resources that are associated with a project can be tracked back to the project with tagging and resource usage reports.
 
 
 

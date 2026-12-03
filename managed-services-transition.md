@@ -3,7 +3,7 @@
 copyright:
 
   years: 2019, 2026
-lastupdated: "2026-10-30"
+lastupdated: "2026-12-02"
 
 keywords: managed services transition, managed services
 
@@ -11,8 +11,13 @@ subcollection: account
 
 ---
 
-# Legacy {{site.data.keyword.cloud_notm}} Managed Services offering transition
+{{site.data.keyword.attribute-definition-list}}
+
+# Transitioning from legacy {{site.data.keyword.cloud_notm}} Managed Services
 {: #legacy-managed-services-transition}
+
+{{site.data.keyword.cloud_notm}} Managed Services lets you choose Wanclouds or self-management by 1 November 2024 so your devices are ready for the 1 January 2025 transition.
+{: shortdesc}
 
 {{site.data.keyword.cloud_notm}} is transitioning its Managed Services support offering, a legacy offering, from managed by IBM to managed by Wanclouds, an IBM partner, or to self-managed by the client. The effective date for this change is 1 January 2025. In most cases, changes, where changes may be needed, will be minor and should not interrupt your operations.
 

@@ -3,7 +3,7 @@
 copyright:
 
   years: 2022, 2026
-lastupdated: "2026-04-17"
+lastupdated: "2026-12-02"
 
 keywords: catalog, restrict visibility, hide object, restrict by user, filter catalog, private catalog, catalog management service, public catalog, preset configuration, preset
 
@@ -13,10 +13,10 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Customizing preset configurations in your private catalogs
+# Customizing preset configurations in {{site.data.keyword.cloud_notm}} catalogs
 {: #restrict-by-user-preset}
 
-Like products, preset configurations in {{site.data.keyword.cloud_notm}} are organized into catalogs. To create a preset configuration, you must first create a preset configuration catalog to contain it.
+Customize {{site.data.keyword.cloud_notm}} preset configuration catalogs to organize standardized deployment settings and authorize team members in your account.
 {: shortdesc}
 
 All private catalogs that are in an account inherit filters that are set by the account owner or administrator at the account level. In addition, if the account is a parent account in an {{site.data.keyword.cloud_notm}} enterprise, the filters apply to all child account groups and accounts.

@@ -3,7 +3,7 @@
 copyright:
 
   years: 2018, 2026
-lastupdated: "2026-10-23"
+lastupdated: "2026-12-02"
 
 keywords: data security, FS-ready, Financial Services, encryption
 
@@ -13,10 +13,10 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Enabling Financial Services Validated for your account
+# Enabling Financial Services Validated for {{site.data.keyword.cloud_notm}} accounts
 {: #enabling-fs-validated}
 
-Enable your {{site.data.keyword.cloud}} account for Financial Services Validated designation to store and manage regulated financial services information securely.
+Enable the Financial Services Validated setting in your {{site.data.keyword.cloud_notm}} account to securely store regulated data and filter compliant catalog services.
 {: shortdesc}
 
 If you have an account that's identified as a Financial Services account, you can use services that are designated as [IBM Cloud for Financial Services Validated](/docs/framework-financial-services?topic=framework-financial-services-about). Services that are designated as IBM Cloud for Financial Services Validated use the industry’s highest levels of encryption certification, provides preventive and compensatory controls for financial services regulatory workloads, multi-architecture support and proactive, and automated security.

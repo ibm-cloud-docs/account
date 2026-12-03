@@ -2,8 +2,8 @@
 
 copyright:
 
-  years: 2023, 2025
-lastupdated: "2025-11-15"
+  years: 2023, 2026
+lastupdated: "2026-12-02"
 
 keywords: login session, end login session, monitor session, your login session, end all login sessions
 
@@ -13,11 +13,13 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Monitoring your login sessions
+# Monitoring and ending your {{site.data.keyword.cloud_notm}} login sessions
 {: #monitor-your-session}
 
-When you log in to the {{site.data.keyword.cloud}} console or {{site.data.keyword.cloud_notm}} command-line interface by using a user ID, a login session is created. You can review your active and expired login sessions on the [Login sessions page](/user/sessions){: external}. You can also end an individual session or all active sessions if a login-related credential, such as a refresh token or an {{site.data.keyword.cloud_notm}} Identity and Access Management (IAM) cookie, is compromised.
+{{site.data.keyword.cloud_notm}} login sessions let you review active and expired sessions and end them to protect your account if a login credential is compromised.
 {: shortdesc}
+
+When you log in to the {{site.data.keyword.cloud}} console or {{site.data.keyword.cloud_notm}} command-line interface by using a user ID, a login session is created. You can review your active and expired login sessions on the [Login sessions page](/user/sessions){: external}. You can also end an individual session or all active sessions if a login-related credential, such as a refresh token or an {{site.data.keyword.cloud_notm}} Identity and Access Management (IAM) cookie, is compromised.
 
 You can also review and end your own login sessions from the IAM Users page. In the {{site.data.keyword.cloud_notm}} console, click **Manage > Access (IAM)**, and select **Users**. Select your own user from the list, and click **View sessions** in the Details section to review your login sessions. 
 {: tip}

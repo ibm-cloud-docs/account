@@ -3,7 +3,7 @@
 copyright:
 
   years: 2019, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-02"
 
 keywords: account upgrade, paid account, upgrade to Pay-As-You-Go, upgrade to Subscription, upgrade my account
 
@@ -13,10 +13,10 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Upgrading your account
+# Upgrading a Lite account to Pay-As-You-Go or Subscription
 {: #upgrading-account}
 
-Lite accounts make it easy to get started with {{site.data.keyword.Bluemix}} and try out services. When you're ready to unlock the full {{site.data.keyword.cloud_notm}} catalog, get additional free resources, and more, you can upgrade to a Pay-As-You-Go or Subscription account.
+{{site.data.keyword.cloud_notm}} lets you upgrade a Lite account to a Pay-As-You-Go or Subscription account to access the full catalog and additional free resources.
 {: shortdesc}
 
 You can view your current account type by going to **Manage** > **Account** > **Account settings** in the {{site.data.keyword.cloud_notm}} console and checking the Account Type section.

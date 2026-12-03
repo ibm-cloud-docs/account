@@ -3,7 +3,7 @@
 copyright:
 
   years: 2019, 2026
-lastupdated: "2026-10-13"
+lastupdated: "2026-12-02"
 
 keywords: promo code, discount, credit, promotion code, promotional code, redeem promos
 
@@ -13,10 +13,10 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Applying promo codes
+# Applying promo codes to your {{site.data.keyword.cloud_notm}} account
 {: #applying-promo-codes}
 
-Promotions are limited-time benefits toward your {{site.data.keyword.Bluemix}} account and services that you can get by applying promo codes. Each promo code can be used one time and is valid only for a certain amount of time. Promo codes are provided on a limited basis by {{site.data.keyword.cloud_notm}} sales to customers with billable accounts.
+Apply promo codes to your {{site.data.keyword.cloud_notm}} account to receive one-time or recurring credit discounts toward billable services and reduce cloud costs.
 {: shortdesc}
 
 Promo codes are typically based on short phrases, like `PROMO200`. If you have an alphanumeric code, such as `a1b2c3def456`, it's a different type of code that is referred to as a feature code. You can apply these codes on the **Manage > Account > Account settings** page or when you register for a new account. For more information, see [Applying feature codes](/docs/account?topic=account-codes).

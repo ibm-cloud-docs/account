@@ -3,7 +3,7 @@
 copyright:
 
   years: 2019, 2026
-lastupdated: "2026-10-23"
+lastupdated: "2026-12-02"
 
 keywords: leaving an account, account membership, remove myself from an account
 
@@ -13,11 +13,13 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-#  Leaving an {{site.data.keyword.cloud}} account as a user member
+# Leaving an {{site.data.keyword.cloud_notm}} account by removing yourself as a user
 {: #account-membership}
 
-As a user on {{site.data.keyword.cloud}}, you can be a member of multiple accounts. If your projects and priorities change or you are added to an account by mistake, you can leave the account.
+{{site.data.keyword.cloud_notm}} lets you leave an account that you no longer need or joined by mistake, which removes your IAM policies and API keys from that account.
 {: shortdesc}
+
+As a user on {{site.data.keyword.cloud}}, you can be a member of multiple accounts. If your projects and priorities change or you are added to an account by mistake, you can leave the account.
 
 When you leave an account, all of your account-related data like IAM policies and API keys are deleted. This action can’t be undone, and an account owner must add you back if you want to join the account again.
 

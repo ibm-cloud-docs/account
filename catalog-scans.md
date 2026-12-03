@@ -3,7 +3,7 @@
 copyright:
 
   years: 2021, 2026
-lastupdated: "2026-11-11"
+lastupdated: "2026-12-02"
 
 keywords: vulnerabilities, scanning, scans, images, software, catalog
 
@@ -13,10 +13,10 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Scanning {{site.data.keyword.cloud}} catalog software for vulnerabilities
+# Scanning {{site.data.keyword.cloud_notm}} catalog software for vulnerabilities
 {: #scans}
 
-Scan {{site.data.keyword.cloud_notm}} catalog software for vulnerabilities before you install it. Download the source package with the CLI, then scan it to reduce security risks.
+{{site.data.keyword.cloud_notm}} lets you download catalog software source packages by using the CLI and scan them for vulnerabilities before you install to reduce security risks.
 {: shortdesc}
 
 ## Before you begin

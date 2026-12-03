@@ -3,7 +3,7 @@
 copyright:
 
   years: 2024, 2026
-lastupdated: "2026-11-11"
+lastupdated: "2026-12-02"
 
 keywords: onboard software, virtual server image, virtual machine image, image, vm, vsi, validate, test, VSI image, VM image, private catalog, vpc, virtual private cloud, software plan, plan, usage-based plan, partner center
 
@@ -124,7 +124,7 @@ To add a usage-based pricing plan to your software, complete the following steps
 1. Provide a description for your pricing plan.
 1. Click **Save**.
 
-After you add a pricing plan to your software version in Partner Center, you can manage it in your catalog as well. This means that you can change the state of your plan to publish it, add features to it, deprecate it, or update certain plan details. For more information, see [Managing software plans in catalogs](/docs/account?topic=account-sw-manage-plans).
+After you add a pricing plan to your software version in Partner Center, you can manage it in your catalog as well. This means that you can change the state of your plan to publish it, add features to it, deprecate it, or update certain plan details. For more information, see [Managing software pricing plans in {{site.data.keyword.cloud_notm}} catalogs](/docs/account?topic=account-sw-manage-plans).
 
 ### Submit tax and EFT forms
 {: #working-submit-tax-eft-sw}

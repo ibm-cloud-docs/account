@@ -3,7 +3,7 @@
 copyright:
 
   years: 2024, 2026
-lastupdated: "2026-04-17"
+lastupdated: "2026-12-02"
 
 keywords: resources, resource quota, quota, service limit
 
@@ -13,11 +13,13 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Viewing resource quotas and service limits
+# Viewing {{site.data.keyword.cloud_notm}} resource quotas and service limits
 {: #view-resource-quota}
 
-The centralized {{site.data.keyword.cloud}} [Resource quotas and service limits](/account/resource-quotas){: external} page provides a way for you to view and manage quotas and limits for infrastructure services, account management, and {{site.data.keyword.IBM_notm}} {{site.data.keyword.iamshort}} (IAM). Quotas are the maximum limit for resources in your account. If the default limit of resources is not suitable for your business needs, you can request the increase of your resource quota values. By viewing and managing resource quotas and limits, you can help ensure efficient resource optimization and prevent overconsumption.
+{{site.data.keyword.cloud_notm}} resource quotas let you view and manage limits for infrastructure services, account management, and IAM to prevent overconsumption.
 {: shortdesc}
+
+Quotas are the maximum limit for resources in your account. You can view and manage them on the [Resource quotas and service limits](/account/resource-quotas){: external} page. If the default limit of resources is not suitable for your business needs, you can request the increase of your resource quota values.
 
 ## Viewing your resource quotas
 {: #view-quota-resource}

@@ -3,7 +3,7 @@
 copyright:
 
  years: 2023, 2026
-lastupdated: "2026-10-12"
+lastupdated: "2026-12-02"
 
 keywords: carbon calculator, cloud carbon calculator, emission calculator, carbon footprint, sustainability, FAQs
 
@@ -15,11 +15,11 @@ content-type: faq
 
 {{site.data.keyword.attribute-definition-list}}
 
-# FAQ for {{site.data.keyword.cloud_notm}} Carbon calculator
+# FAQ for using the {{site.data.keyword.cloud_notm}} carbon calculator
 {: #carboncalcfaqs}
 
-FAQ for {{site.data.keyword.cloud}} Carbon calculator might include questions on how to find guidance on accessing emissions reports, understanding how emissions are calculated, supported services, to use data with ESG tools like IBM Envizi, and providing feedback. To find all FAQ for {{site.data.keyword.cloud_notm}}, see our [FAQ library](/docs/faqs).
-{: shortdesc} 
+FAQ for the {{site.data.keyword.cloud_notm}} carbon calculator helps you find answers about data access permissions, emission calculation methods, and supported services. To find all FAQ for {{site.data.keyword.cloud_notm}}, see our [FAQ library](/docs/faqs).
+{: shortdesc}
 
 ## Why can't I see my emissions data?
 {: #carboncalc-emissions}
