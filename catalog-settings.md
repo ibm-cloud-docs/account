@@ -3,7 +3,7 @@
 copyright:
 
   years: 2019, 2026
-lastupdated: "2026-12-01"
+lastupdated: "2026-12-04"
 
 
 keywords: catalog, private catalogs, visibility, filter catalog, hide product, catalog filtering, enterprise, account group, child account, account, restrict
@@ -328,7 +328,7 @@ This action can be done only through the console, API, or SDKs. To see the steps
 {: #audit-logs-table-api}
 {: api}
 
-You can view changes made to your private catalogs by calling the [Catalog Management API](https://cloud.ibm.com/apidocs/resource-catalog/private-catalog#get-catalog-audit) as shown in the following sample request.
+You can view changes made to your private catalogs by calling the [Catalog Management API](https://cloud.ibm.com/docs/apis/resource-catalog/private-catalog#get-catalog-audit) as shown in the following sample request.
 
 ```bash
 curl -X "GET" \

@@ -200,7 +200,7 @@ toc:
           topics:
           - link:
               label: Catalog Management
-              href: https://{DomainName}/apidocs/resource-catalog/private-catalog
+              href: https://{DomainName}/docs/apis/resource-catalog/private-catalog
           - link:
               label: Global Catalog
               href: https://{DomainName}/apidocs/resource-catalog/global-catalog

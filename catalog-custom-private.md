@@ -3,7 +3,7 @@
 copyright:
 
   years: 2020, 2026
-lastupdated: "2026-12-02"
+lastupdated: "2026-12-04"
 
 keywords: catalog, restrict visibility, hide product, restrict by user, filter catalog, private catalog, catalog management service, public catalog, delete catalog, create catalog, catalog banner
 
@@ -318,7 +318,7 @@ curl -X "PUT" "https://cm.globalcatalog.cloud.ibm.com/api/v1-beta/catalogaccount
 {: curl}
 
 
-See the [Catalog Management API](https://cloud.ibm.com/apidocs/resource-catalog/private-catalog#update-catalog-account) for more information.
+See the [Catalog Management API](https://cloud.ibm.com/docs/apis/resource-catalog/private-catalog#update-catalog-account) for more information.
 
 ## Authorizing access to private catalogs by using the API
 {: #customcatalog-access-api}
