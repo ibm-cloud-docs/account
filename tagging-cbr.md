@@ -3,7 +3,7 @@
 copyright:
 
   years: 2024, 2026
-lastupdated: "2026-10-23"
+lastupdated: "2026-12-04"
 
 keywords: context-based restrictions, protecting tagging, security, global tagging, access tags, ghost-tags
 
@@ -30,7 +30,7 @@ Review the following access requirements:
 - A user must have either the Editor or Administrator role on the context-based restrictions service to create, update, or delete network zones.
 - A user with the Viewer role on the context-based restrictions service can add only network zones to a rule.
 
-To protect your resources with context-based restrictions, see the tutorial for [Leveraging context-based restrictions to secure your resources](/docs/account?topic=account-context-restrictions-tutorial).
+To protect your resources with context-based restrictions, see the tutorial for [Leveraging context-based restrictions to secure your resources](/docs/iam?topic=iam-context-restrictions-tutorial).
 
 ## How the Tagging service integrates with context-based restrictions
 {: #cbr-overview-tagging}

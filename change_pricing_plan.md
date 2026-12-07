@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-02"
+lastupdated: "2026-12-04"
 
 keywords: change service, switch service, service plan, pricing plan
 
@@ -20,7 +20,7 @@ Switch the pricing plan of an {{site.data.keyword.cloud_notm}} service from the 
 
 You can switch the pricing plan only for certain services. Pricing plans for some services cannot be reduced, or downgraded, to a prior plan. See the documentation for the specific service for information about what plan changes are allowed.
 
-If the ability to switch a plan is enabled for the service, a **Plan** option is displayed on the service instance dashboard. Each service has a different set of steps to follow if you switch your plan. For more information, see section [How you're charged](/docs/account?topic=account-charges).
+If the ability to switch a plan is enabled for the service, a **Plan** option is displayed on the service instance dashboard. Each service has a different set of steps to follow if you switch your plan. For more information, see [Understanding {{site.data.keyword.cloud_notm}} billing and pricing charges](/docs/account?topic=account-billing-pricing-charges).
 
 Are you looking for details about upgrading your account type? See [Tracking usage and spend for {{site.data.keyword.cloud_notm}} projects by using tags](/docs/account?topic=account-upgrading-account) for more information.
 {: note}
