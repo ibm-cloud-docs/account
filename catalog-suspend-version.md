@@ -3,7 +3,7 @@
 copyright:
 
   years: 2021, 2026
-lastupdated: "2026-12-02"
+lastupdated: "2026-12-08"
 
 keywords: onboard software, suspend, support, software, sellers, catalog, Partner Center - Sell, remove, delete, deprecate, catalogs, private catalogs
 
@@ -13,7 +13,7 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Suspending a product version in a {{site.data.keyword.cloud_notm}} private catalog
+# Suspending a product version in an {{site.data.keyword.cloud_notm}} private catalog
 {: #suspend-product}
 
 Suspend a product version in your {{site.data.keyword.cloud_notm}} private catalog to temporarily halt new installations while investigating bugs or vulnerabilities.
