@@ -3,7 +3,7 @@
 copyright:
 
   years: 2020, 2026
-lastupdated: "2026-12-02"
+lastupdated: "2026-12-09"
 
 keywords: migration FAQs, data centers
 
@@ -15,10 +15,10 @@ content-type: faq
 
 {{site.data.keyword.attribute-definition-list}}
 
-# FAQ about migrating {{site.data.keyword.cloud_notm}} resources to a new data center
+# FAQ about {{site.data.keyword.cloud_notm}} data center migration and transition
 {: #faqs-migrating-resources}
 
-FAQ about migrating resources helps you plan your move to a new {{site.data.keyword.cloud_notm}} data center by explaining why migrations occur and what to expect during the transition. To find all FAQ for {{site.data.keyword.cloud}}, see our [FAQ library](/docs/faqs).
+FAQ about {{site.data.keyword.cloud_notm}} data center migration helps you plan your move by explaining why migrations occur and what to expect, so you avoid service interruption.
 {: shortdesc}
 
 ## Why am I required to migrate my resources?

@@ -4,7 +4,7 @@
 copyright:
 
   years: 2024, 2026
-lastupdated: "2026-12-02"
+lastupdated: "2026-12-08"
 
 keywords: onboard software, pricing plans, manage plans, usage-based plan, software, catalog, partner center, catalog, private catalog, catalog management
 
@@ -32,7 +32,7 @@ Usage-based pricing plans are available only for software that is onboarded with
 
 Before you can manage pricing plans in your catalog, complete the following tasks:
 
-1. Onboard software to your account. For more information, see [Onboarding software to a {{site.data.keyword.cloud_notm}} private catalog](/docs/account?topic=account-create-private-catalog&interface=ui).
+1. Onboard software to your account. For more information, see [Onboarding software to an {{site.data.keyword.cloud_notm}} private catalog](/docs/account?topic=account-create-private-catalog&interface=ui).
 1. Define your pricing model for your software by completing the following steps:
     1. In the {{site.data.keyword.cloud_notm}} console, click **Manage > Catalogs > Private catalogs**.
     1. Select the private catalog that contains the software that you want to add a plan to.
