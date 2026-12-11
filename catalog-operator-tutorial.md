@@ -3,7 +3,7 @@
 copyright:
 
   years: 2021, 2026
-lastupdated: "2026-12-02"
+lastupdated: "2026-12-11"
 
 keywords: onboard software, operator, validate, test, Red Hat OpenShift cluster, sample Node-RED Operator, CSV file, CSV, operator bundle, TGZ file
 
@@ -19,7 +19,7 @@ completion-time: 45m
 {{site.data.keyword.attribute-definition-list}}
 
 
-# Onboard a GitHub Operator to an {{site.data.keyword.cloud_notm}} private catalog
+# Onboarding a GitHub Operator to an {{site.data.keyword.cloud_notm}} private catalog
 {: #catalog-operator-gh}
 {: toc-content-type="tutorial"}
 {: toc-services="Registry"}

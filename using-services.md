@@ -3,7 +3,7 @@
 copyright:
 
   years: 2018, 2026
-lastupdated: "2026-10-21"
+lastupdated: "2026-12-11"
 
 keywords: classic infrastructure assets, application development, services that work with classic infrastructure
 
@@ -13,8 +13,11 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Using services with classic infrastructure assets
+# Adding {{site.data.keyword.cloud_notm}} services to classic infrastructure assets
 {: #api-services-infrastructure}
+
+{{site.data.keyword.cloud_notm}} lets you use API-based services with classic infrastructure assets, so you can add Watson capabilities to your apps and see charges on one invoice.
+{: shortdesc}
 
 You can easily use API-based public {{site.data.keyword.Bluemix}} services with your classic infrastructure assets. All APIs are secure and encrypted so that your data is protected.
 

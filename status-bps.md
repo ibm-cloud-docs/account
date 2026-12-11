@@ -3,7 +3,7 @@
 copyright:
 
   years: 2015, 2026
-lastupdated: "2026-04-17"
+lastupdated: "2026-12-11"
 
 keywords: upcoming maintenance, stay up-to-date, monitor status
 
@@ -13,11 +13,13 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Monitoring status best practices
+# Monitoring {{site.data.keyword.cloud_notm}} status and maintenance windows
 {: #best-practices}
 
-To create a plan and stay informed, use the following best practices for monitoring the status of {{site.data.keyword.Bluemix}}. Ongoing incidents or planned maintenance windows that impact a finite set of accounts do not display on the Status page. The notifications for those events are published only to the customer [Notifications page](https://{DomainName}/notifications){: external}.
+{{site.data.keyword.cloud_notm}} lets you monitor platform status, maintenance windows, and incidents, so you can plan ahead and stay informed about events that affect your account.
 {: shortdesc}
+
+To create a plan and stay informed, use the following best practices for monitoring the status of {{site.data.keyword.Bluemix}}. Ongoing incidents or planned maintenance windows that impact a finite set of accounts do not display on the Status page. The notifications for those events are published only to the customer [Notifications page](https://{DomainName}/notifications){: external}.
 
 ## Check for upcoming maintenance windows
 {: #monbp-checmaintwin}
