@@ -3,7 +3,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-10-23"
+lastupdated: "2026-12-11"
 
 keywords: license, entitlement, software, passport advantage, cloud pak, binding a license, PPA, part number
 
@@ -13,10 +13,10 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Assigning {{site.data.keyword.cloud}} software licenses to your account
+# Assigning {{site.data.keyword.cloud_notm}} software licenses to your account
 {: #software-license}
 
-Assign {{site.data.keyword.cloud}} software licenses purchased through {{site.data.keyword.IBM}} Passport Advantage to your account to install and entitle software products for a set period.
+{{site.data.keyword.cloud_notm}} lets you assign software licenses purchased through {{site.data.keyword.IBM_notm}} Passport Advantage to your account, so you can install and entitle software products.
 {: shortdesc}
 
 ## Acquiring a license 

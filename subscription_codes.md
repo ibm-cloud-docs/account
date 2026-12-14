@@ -3,7 +3,7 @@
 copyright:
 
   years: 2020, 2026
-lastupdated: "2026-06-05"
+lastupdated: "2026-12-11"
 
 keywords: subscription code, subscription credit, discount code, promo code, feature code 
 
@@ -13,11 +13,13 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Applying subscription codes 
+# Applying subscription codes to your {{site.data.keyword.cloud_notm}} account
 {: #subscription_code}
 
-After you buy a subscription for platform or support credit, you must add the credit to your account by applying a subscription code to an existing account or a new account when you register. Applying the code helps ensure that the credit is added to your account and you don't have unexpected overage charges.
+{{site.data.keyword.cloud_notm}} lets you add platform or support credit by applying a subscription code to an existing or new account, so you avoid overage charges.
 {: shortdesc}
+
+After you buy a subscription for platform or support credit, you must add the credit to your account by applying a subscription code to an existing account or a new account when you register. Applying the code helps ensure that the credit is added to your account and you don't have unexpected overage charges.
 
 If you set up your first subscription from the [Subscriptions page](/billing/subscriptions), the credit for this subscription is automatically added to your account - no code required.
 {: tip}

@@ -2,8 +2,8 @@
 
 copyright:
 
-  years: 2022, 2025
-lastupdated: "2025-01-28"
+  years: 2022, 2026
+lastupdated: "2026-12-11"
 
 keywords: terraform, embed code
 
@@ -13,10 +13,10 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Embedding software in Terraform
+# Embedding {{site.data.keyword.cloud_notm}} catalog software in Terraform templates
 {: #catalog-embed-code}
 
-Instead of deploying the product on {{site.data.keyword.cloud}}, you can copy and embed the product's code into your own Terraform configuration. This task is for users who are experienced with Terraform.
+{{site.data.keyword.cloud_notm}} lets you embed catalog product code in your own Terraform template, so you can run it locally instead of deploying it on {{site.data.keyword.cloud_notm}}.
 {: shortdesc}
 
 ## Before you begin

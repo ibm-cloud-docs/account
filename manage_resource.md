@@ -2,7 +2,7 @@
 copyright:
 
   years: 2019, 2026
-lastupdated: "2026-12-02"
+lastupdated: "2026-12-11"
 
 keywords: resource, account resources, create resource, access to create resources, delete resource, delete instance, search, find, search for instance, search for resource
 
@@ -11,7 +11,7 @@ subcollection: account
 ---
 {{site.data.keyword.attribute-definition-list}}
 
-# Managing {{site.data.keyword.cloud_notm}} resources
+# Creating, searching, and deleting {{site.data.keyword.cloud_notm}} resources
 {: #manage_resource}
 
 {{site.data.keyword.cloud_notm}} lets you create, search for, and delete resources in the console, CLI, API, or Terraform so you can manage the services in your account.

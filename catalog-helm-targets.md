@@ -2,8 +2,8 @@
 
 copyright:
 
-  years: 2020, 2025
-lastupdated: "2025-11-15"
+  years: 2020, 2026
+lastupdated: "2026-12-11"
 
 keywords: onboard software, Helm chart, software, private catalog, target, deployment target
 
@@ -13,10 +13,10 @@ subcollection: account
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Deploying a Helm chart to a new target
+# Deploying a Helm chart to a new target in a private catalog
 {: #helm-targets}
 
-You can copy the configuration of an existing version of a Helm chart and deploy it to a new deployment target. The deployment target options for Helm charts are {{site.data.keyword.containerlong_notm}} and {{site.data.keyword.openshiftlong_notm}}.
+{{site.data.keyword.cloud_notm}} lets you reuse a Helm chart configuration by deploying it to a new target, such as {{site.data.keyword.containerlong_notm}} or {{site.data.keyword.openshiftlong_notm}}.
 {: shortdesc}
 
 ## Deploying a Helm chart to a new target using the console
