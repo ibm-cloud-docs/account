@@ -3,7 +3,7 @@
 copyright:
 
   years: 2015, 2026
-lastupdated: "2026-12-02"
+lastupdated: "2026-12-14"
 
 keywords: account settings, delete account, account errors, reassign account, view tags, batch registration, transfer account ownership, upgrade, convert, trial, Lite, cancel account, terminate account, suspend account
 
@@ -376,7 +376,7 @@ When you delete an access management tag from the account, any associated IAM po
 
 Yes, you can attach and detach user tags and service tags from resource groups. To do so, you must have at least the editor role on the resource group.
 
-The capability is available through [CLI](/docs/account?topic=account-ibmcloud_commands_resource#ibmcloud_resource_tag_attach) and [API](/apidocs/tagging#attach-tag).
+The capability is available through [CLI](/docs/cli?topic=cli-ibmcloud_commands_resource#ibmcloud_resource_tag_attach) and [API](/apidocs/tagging#attach-tag).
 With the CLI you can first use `ibmcloud resource search type:resource-group` to list the resource groups in the account you are logged in, and record the name of the resource group(s) you want to attach tags to, and then finally use the `ibmcloud resource tag-attach` command.
 
 ## Can I attach and detach tags from accounts?
@@ -386,7 +386,7 @@ With the CLI you can first use `ibmcloud resource search type:resource-group` to
 
 Yes, you can attach and detach user tags and service tags from accounts. To do so, you must have at least the editor role on the account.
 
-The capability is available through [CLI](/docs/account?topic=account-ibmcloud_commands_resource#ibmcloud_resource_tag_attach) and [API](/apidocs/tagging#attach-tag).
+The capability is available through [CLI](/docs/cli?topic=cli-ibmcloud_commands_resource#ibmcloud_resource_tag_attach) and [API](/apidocs/tagging#attach-tag).
 With the CLI you can first use `ibmcloud resource search type:account` to get the details of the account you are logged in, and record the account name, and then finally use the `ibmcloud resource tag-attach` command.
 
 ## How do I view my dashboard role?
@@ -422,7 +422,7 @@ If you created a Lite account before 25 October 2021, you can continue working a
 {: #instance-create}
 {: faq}
 
-From the [Resource list](/resources), expand the appropriate section, and click the row for the instance that you want more details about. You can find more details about the resource display including when the resource was created and by whom. To view the details by using the CLI, see [ibmcloud resource service-instance](/docs/account?topic=account-ibmcloud_commands_resource#ibmcloud_resource_service_instance).
+From the [Resource list](/resources), expand the appropriate section, and click the row for the instance that you want more details about. You can find more details about the resource display including when the resource was created and by whom. To view the details by using the CLI, see [ibmcloud resource service-instance](/docs/cli?topic=cli-ibmcloud_commands_resource#ibmcloud_resource_service_instance).
 
 For classic infrastructure services, you can get similar information by using the [Audit log](/docs/account?topic=account-audit-log).
 
