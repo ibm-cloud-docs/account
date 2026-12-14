@@ -3,7 +3,7 @@
 copyright:
 
   years: 2017, 2026
-lastupdated: "2026-10-23"
+lastupdated: "2026-12-14"
 
 keywords: view usage, view cost, service usage, usage report, usage permissions, usage details, SoftLayer billing, classic infrastructure usage, orders, IaaS usage, invoice, billing item
 
@@ -173,7 +173,7 @@ As an alternative to the console, you can view your usage by using the {{site.da
    ```
    {: codeblock}
 
-1. View resource usage by running the [**`ibmcloud billing`** command](/docs/account?topic=account-ibmcloud_billing) as shown in the following examples.
+1. View resource usage by running the [**`ibmcloud billing`** command](/docs/cli?topic=cli-ibmcloud_billing) as shown in the following examples.
 
    * View usage across the entire account for the current month (account admin only).
 
