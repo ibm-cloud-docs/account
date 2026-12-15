@@ -33,18 +33,6 @@ With Cost Estimator (new experience), you can:
 * **Validate sizing and pricing**: Verify configuration options against {{site.data.keyword.cloud_notm}} sizing rules to display supported configurations and pricing details.
 * **Size migration workloads**: Upload virtual machine inventory files (such as RVTools reports) to map workloads to matching {{site.data.keyword.cloud_notm}} configurations.
 
-### Original experience and new experience
-{: #ce-about-experiences}
-
-Cost Estimator is available in two experiences. When you go to the [Cost Estimator](/estimator) page, the original experience is displayed first. To use the new experience, click **Try new experience**. To go back to the original experience, click **Return**.
-
-| | Original experience | New experience |
-|---|---|---|
-| How you build an estimate | Add products and plans from the catalog to a saved estimate. | Add and configure services on an interactive canvas. |
-| Other capabilities | Share an estimate by link, create quotes for classic infrastructure services, and view supported billing currencies. | Upload RVTools reports, apply solution templates, group services, and export a bill of materials. |
-| Documentation | [Estimating costs with Cost Estimator (original experience)](/docs/account?topic=account-estimate-cost) | This topic and the related topics. |
-{: caption="Cost Estimator experiences" caption-side="top"}
-
 ## Before you begin
 {: #ce-prereqs}
 

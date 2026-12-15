@@ -26,11 +26,6 @@ Review general questions about the {{site.data.keyword.cloud_notm}} Cost Estimat
 
 The {{site.data.keyword.cloud_notm}} Cost Estimator is a planning tool that helps you estimate monthly costs for {{site.data.keyword.cloud_notm}} services before deployment. It enables you to build and compare solution configurations, analyze pricing impacts, and make informed decisions during solution planning.
 
-## What is the difference between the original experience and the new experience?
-{: #ce-faq-experiences}
-{: faq}
-
-When you go to the [Cost Estimator](/estimator) page, the original experience is displayed first. Click **Try new experience** to use the new experience, which provides an interactive canvas, RVTools uploads, solution templates, groups, and Bill of Materials exports. Click **Return** to go back to the original experience. For more information, see [Estimating workload costs with Cost Estimator (new experience)](/docs/account?topic=account-cost-estimator) and [Estimating costs with Cost Estimator (original experience)](/docs/account?topic=account-estimate-cost).
 
 ## Is the Cost Estimator free to use?
 {: #ce-faq-is-free}
