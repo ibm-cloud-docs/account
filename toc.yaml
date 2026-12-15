@@ -186,6 +186,14 @@ toc:
           - migrate-billing.md
           - migrate-bp-billing.md
       - topicgroup:
+          label: Working with Cost Estimator (new experience)
+          topics:
+          - ce-estimate-tutorial.md
+          - ce-estimate-templates.md
+          - ce-import-inventory.md
+          - ce-group-services.md
+          - ce-manage-estimates.md
+      - topicgroup:
           label: Observability
           topics:
           - at-events-am.md
@@ -271,6 +279,16 @@ toc:
           - invoice_faqs.md
           - cc-faqs.md
           - commitment-faqs.md
+          - topicgroup:
+              label: Cost Estimator (new experience)
+              topics:
+              - ce-faq.md
+              - ce-faq-general.md
+              - ce-faq-pricing.md
+              - ce-faq-estimates.md
+              - ce-faq-services.md
+              - ce-faq-regions.md
+              - ce-faq-solution-planning.md
       - topicgroup:
           label: Troubleshooting accessing IBM Cloud
           topics:
@@ -329,4 +347,10 @@ toc:
           - ts-cc-error-messages.md
           - topic: ts-add-creditcard.md
           - topic: ts-cpq-credit-card.md
+      - topicgroup:
+          label: Troubleshooting Cost Estimator (new experience)
+          topics:
+          - ts-ce-pricing-discrepancy.md
+          - ts-ce-config-unavailable.md
+          - ts-ce-not-loading.md
       - known-issues.md

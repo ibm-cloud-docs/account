@@ -3,9 +3,9 @@
 copyright:
 
  years: 2015, 2026
-lastupdated: "2026-10-23"
+lastupdated: "2026-12-15"
 
-keywords: quote cost, find cost, estimate cost, estimate bill, total cost, service cost, cost estimator, infrastructure quote, compute quote, vsi quote, bare metal quote, savings plan
+keywords: quote cost, find cost, estimate cost, estimate bill, total cost, service cost, cost estimator, new experience, original experience, infrastructure quote, compute quote, vsi quote, bare metal quote, savings plan
 
 subcollection: account
 
@@ -23,6 +23,23 @@ You can use the cost estimator to estimate the cost of {{site.data.keyword.cloud
 
 Estimates can now be saved to an account. Make sure you're in the account that you want to save the estimate to. If you have existing estimates, they must be converted to a saved estimate that is attached to an account.
 {: important}
+
+## Using the new experience
+{: #ce-use-new-experience}
+
+The cost estimator is available in two experiences. When you go to the [Cost Estimator](/estimator) page, the original experience is displayed first. The steps in the rest of this topic describe the original experience.
+
+The new experience provides an interactive canvas where you can size, model, and estimate costs for multi-service workloads. In the new experience, you can also upload RVTools reports to size migration workloads, apply solution templates, organize services into groups, and export a bill of materials.
+
+To use the new experience, complete the following steps:
+
+1. Go to the [Cost Estimator](/estimator) page.
+1. Click **Try new experience**.
+
+To go back to the original experience, click **Return**.
+{: tip}
+
+For the complete steps to create, save, and export an estimate in the new experience, see [Estimating workload costs with Cost Estimator (new experience)](/docs/account?topic=account-cost-estimator).
 
 ## Creating an estimate
 {: #new-estimate}
